@@ -1,1 +1,1 @@
-const b2 = 123
+const b2 = '123'
